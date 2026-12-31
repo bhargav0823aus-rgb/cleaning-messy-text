@@ -1,4 +1,4 @@
-# Code map: Cleaning Messy Text
+# Code map: Text Preprocessing Using Regex and Stemming
 
 Every file, class, method and function in this project: what it does, and why it is there.
 

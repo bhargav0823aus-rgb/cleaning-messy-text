@@ -1,4 +1,4 @@
-# Cleaning Messy Text
+# Text Preprocessing Using Regex and Stemming
 
 Before a computer can do anything clever with text, someone has to answer some dull questions. Where does a sentence end? Is *can't* one word or two? Are *connect* and *connections* the same word?
 
