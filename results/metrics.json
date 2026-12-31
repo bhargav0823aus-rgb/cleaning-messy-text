@@ -1,0 +1,33 @@
+{
+  "stemmer": {
+    "words": 23531,
+    "same_as_official": 23531,
+    "different_words": 23531,
+    "different_stems": 14950
+  },
+  "words": {
+    "split at spaces": {
+      "precision": 0.8558,
+      "recall": 0.7344,
+      "f1": 0.7904
+    },
+    "this tokeniser": {
+      "precision": 0.9663,
+      "recall": 0.9853,
+      "f1": 0.9757
+    }
+  },
+  "sentences": {
+    "split at every . ! ?": {
+      "precision": 0.9628,
+      "recall": 0.8719,
+      "f1": 0.9151
+    },
+    "this splitter": {
+      "precision": 0.9712,
+      "recall": 0.8758,
+      "f1": 0.921
+    }
+  },
+  "test_sentences": 2077
+}
