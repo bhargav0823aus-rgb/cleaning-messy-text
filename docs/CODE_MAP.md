@@ -25,7 +25,7 @@ Splits text into words with one ordered list of patterns.
 |---|---|---|---|
 | [`_which()`](../src/textclean/tokenizer.py#L23) | Finds out which pattern matched a piece of text | One pattern has a helper group inside it, which must be ignored | `tokenize_with_types` |
 | [`tokenize_with_types()`](../src/textclean/tokenizer.py#L27) | Returns each piece together with the name of the rule that found it | Shows why the text was cut where it was | the tests, or you |
-| [`tokenize()`](../src/textclean/tokenizer.py#L31) | Returns only the pieces | The function you normally use | `main` in evaluate.py |
+| [`tokenize()`](../src/textclean/tokenizer.py#L31) | Splits text and returns only the pieces, as a plain list | The simplest way to use the tokeniser | `main` in evaluate.py |
 
 ## sentences.py
 
