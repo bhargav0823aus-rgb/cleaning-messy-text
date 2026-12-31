@@ -102,6 +102,12 @@ The sentence splitter is only a little better than the simplest method, and ther
 
 **My first sentence splitter was worse than the simplest method.** It assumed that a lower-case letter after a full stop meant the sentence was still going. That is true in books, but plenty of people online never use capitals. Reading the mistakes one by one made it obvious. The rule now applies only after something that looks like an abbreviation.
 
+## Code map
+
+![Every file and function](docs/code-map.png)
+
+Each box is a file. Orange boxes are the ones you run, and arrows show which file uses which. **[Read the full guide](docs/CODE_MAP.md)** for what each of the 20 functions, classes and methods does, why it is there, and what uses it.
+
 ## Run it
 
 ```bash
